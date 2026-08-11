@@ -1,0 +1,31 @@
+experiment:
+  id: EXP-XXX
+  status: active
+  hypothesis: >
+    [Clear, testable hypothesis]
+  segment:
+    industry: 
+    role: 
+    team_size: 
+    geography: 
+  message_variant: 
+  offer_variant: 
+  channel: email | linkedin | phone
+  sample_size_target: 50
+  metrics:
+    sent: 0
+    delivered: 0
+    opened: 0
+    replies: 0
+    positive_replies: 0
+    discoveries_booked: 0
+    qualified: 0
+    audits_closed: 0
+    implementations_closed: 0
+    revenue_closed: 0
+  result_interpretation: pending
+  decision: 
+  learned:
+    - 
+  created: YYYY-MM-DD
+  updated: YYYY-MM-DD

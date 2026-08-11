@@ -1,0 +1,31 @@
+experiment:
+  id: EXP-001
+  status: active
+  hypothesis: >
+    Real estate team leaders with 5+ agents respond better to
+    lead-response messaging than general automation messaging.
+  segment:
+    industry: real_estate
+    role: team_leader
+    team_size: "5+"
+    geography: Austin
+  message_variant: lead_response_v1
+  offer_variant: paid_audit_2500
+  channel: email
+  sample_size_target: 50
+  metrics:
+    sent: 0
+    delivered: 0
+    opened: 0
+    replies: 0
+    positive_replies: 0
+    discoveries_booked: 0
+    qualified: 0
+    audits_closed: 0
+    implementations_closed: 0
+    revenue_closed: 0
+  result_interpretation: pending
+  decision: 
+  learned: []
+  created: 2026-08-11
+  updated: 2026-08-11
